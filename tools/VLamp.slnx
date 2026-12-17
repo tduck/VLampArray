@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VLamp.Core.Tests/VLamp.Core.Tests.csproj" />
+  <Project Path="VLamp.Core/VLamp.Core.csproj" />
+</Solution>
